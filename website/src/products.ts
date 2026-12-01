@@ -13,6 +13,6 @@ const rillboardDownloadDirectory = '/downloads/rillboard/' + rillboardVersion
 export const rillboardDownloads = {
   deb: rillboardDownloadDirectory + '/rillboard.deb',
   portable: rillboardDownloadDirectory + '/rillboard-linux.tar.gz',
-  installer: rillboardDownloadDirectory + '/Rillboard-Windows.zip',
-  standalone: rillboardDownloadDirectory + '/Rillboard.exe',
+  installer: rillboardDownloadDirectory + '/Rillboard-Windows.zip?build=teaching-branding',
+  standalone: rillboardDownloadDirectory + '/Rillboard.exe?build=teaching-branding',
 }
