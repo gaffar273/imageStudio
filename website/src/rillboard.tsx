@@ -40,9 +40,13 @@ function Rillboard() {
       <section id="release-notes" className="landing-section" aria-labelledby="release-title">
         <div className="section-head">
           <h2 id="release-title">What’s new in <Em>{rillboardVersion}</Em></h2>
-          <p><time dateTime="2026-11-28">November 28, 2026</time></p>
+          <p><time dateTime="2026-12-04">December 4, 2026</time></p>
         </div>
         <div className="rillboard-guide">
+          <article>
+            <h3>Import PDF and Word files on Windows and Linux</h3>
+            <p>Choose <strong>Import PDF or Word…</strong> or drop a PDF or Word (.docx) file onto the board. Pages appear as images below your work. For PDFs longer than 20 pages, choose the range to import.</p>
+          </article>
           <article>
             <h3>Write on PDFs and slides on Windows</h3>
             <p>Choose <strong>Import PDF or PowerPoint…</strong> from the board menu. Pages appear in order below your work, with the pen ready. PowerPoint files (.ppt and .pptx) open through PowerPoint or WPS Presentation installed on your PC.</p>
