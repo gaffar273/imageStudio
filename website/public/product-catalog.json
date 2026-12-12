@@ -53,5 +53,23 @@
       "Optional live teaching"
     ],
     "summary": "Draw, graph, and calculate offline on Windows or Linux."
+  },
+  {
+    "slug": "runix",
+    "name": "Runix",
+    "platform": "Self-hosted · Docker",
+    "category": "Developer tools",
+    "description": "Deploy from Git or a local folder, manage databases and share live apps from your laptop or VPS.",
+    "repository": "https://github.com/gaffar273/runix",
+    "image": "/media/runix/overview.png",
+    "alt": "Runix dashboard showing deployment activity and six example projects",
+    "theme": "runix",
+    "walkthrough": "#tour",
+    "features": [
+      "Git and local deployments",
+      "Private databases and backups",
+      "Public links and custom domains"
+    ],
+    "summary": "Deploy apps and manage databases on your own laptop or server."
   }
 ]

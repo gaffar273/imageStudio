@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/runix",
+      "destination": "/product/runix",
+      "permanent": true
+    },
+    {
       "source": "/glideYT",
       "destination": "/product/glideYT",
       "permanent": true
@@ -16,6 +21,9 @@
     }
   ],
   "rewrites": [
+    { "source": "/product/runix/docs", "destination": "/product/runix/docs/index.html" },
+    { "source": "/product/runix/docs/:guide", "destination": "/product/runix/docs/:guide/index.html" },
+    { "source": "/product/runix/docs/:group/:guide", "destination": "/product/runix/docs/:group/:guide/index.html" },
     {
       "source": "/product/:slug",
       "destination": "/product/:slug/index.html"

@@ -97,9 +97,8 @@
 .work-link { margin-top: auto; }
 .work-cover:hover, .work-cover:focus-visible { border-color: #777a83; }
 .work-cover:hover .work-link { color: var(--blue); }
-@media (min-width: 1000px) {
-  .work-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-}
+.runix .work-picture { background: #090909 url('/media/runix/range.webp') center / cover; }
+.runix .work-screen { top: 25%; box-shadow: 0 0 0 4px #ffffff20, 0 10px 40px #0008; }
 @media (prefers-reduced-motion: no-preference) {
   .work-screen { transition: translate .25s ease; }
   .work-cover:hover .work-screen { translate: 0 -5px; }

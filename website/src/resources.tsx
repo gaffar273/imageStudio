@@ -27,14 +27,18 @@ function ResourcePage({ support }: { support: boolean }) {
   return <><a className="page-skip" href="#main">Skip to content</a>
     <main id="main" className="resource-page">
       <header><h1>{support ? 'Support' : 'Downloads'}<em>.</em></h1>
-        <p>{support ? 'Find a setup guide or contact the studio about a problem with your app.' : 'Get the latest release for your device.'}</p>
+        <p>{support ? 'Find a setup guide or contact the studio about a problem with your app.' : 'Get the latest apps and installation instructions.'}</p>
       </header>
       <div className="resource-list">{products.map(product =>
         <article key={product.slug}>
           <div><h2>{product.name}</h2><p>{product.platform}{!support && product.slug === 'rillboard' && ` · ${rillboardVersion}`}</p></div>
           <div className="resource-actions">{support ?
-            <><Button variant="dark" href={'/product/' + product.slug + '#guide'}>Setup guide</Button>
+            <><Button variant="dark" href={product.slug === 'runix' ? '/product/runix/docs/' : '/product/' + product.slug + '#guide'}>Setup guide</Button>
               <Button href={product.repository + '/issues'}>Report an issue</Button></> :
+            product.slug === 'runix' ? <>
+              <Button variant="dark" href="/product/runix/docs/compose/">Install Runix</Button>
+              <a className="resource-link" href={product.repository}>Source on GitHub</a>
+            </> :
             <><Installers slug={product.slug} repository={product.repository} />
               <a className="resource-link" href={product.slug === 'rillboard' ? '/product/rillboard#release-notes' : product.repository + '/releases'}>Release notes</a></>}
           </div>

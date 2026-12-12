@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{title}} · Runix Docs</title>
+  <meta name="description" content="{{description}}">
+  <link rel="canonical" href="{{canonical}}">
+  <link rel="icon" href="/runix-icon.svg">
+  <meta property="og:title" content="{{title}} · Runix Docs">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{canonical}}">
+  <meta property="og:image" content="https://agslabs.tech/media/runix/social.png">
+  <script>try{if(localStorage.getItem('runix-docs-theme')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
+  <link rel="stylesheet" href="/src/runix-docs.css">
+  <script type="module" src="/src/runix-docs.ts"></script>
+</head>
+<body>
+  <a class="skip" href="#guide">Skip to guide</a>
+  <header class="topbar"><div class="bound">
+    <button id="toggle-nav" aria-label="Browse guides" aria-expanded="false" aria-controls="guides">{{menuIcon}}</button>
+    <a class="brand" href="/product/runix"><img width="34" height="34" src="/runix-icon.svg" alt="">Runix</a>
+    <a class="docs" href="{{base}}">Docs</a>
+    <button id="open-search" aria-label="Search documentation" aria-haspopup="dialog">{{search}}<span>Search docs…</span><kbd>Ctrl K</kbd></button>
+    <a class="visit" href="/product/runix">Product</a>
+    <a class="repo" href="https://github.com/gaffar273/runix" aria-label="Runix on GitHub"><img width="19" height="19" src="/media/runix/github.svg" alt=""></a>
+    <button id="theme" aria-label="Switch theme">{{sun}}{{moon}}</button>
+  </div></header>
+  <div class="bound layout">
+    <nav id="guides" aria-label="Guides">{{menu}}</nav>
+    <main id="guide">
+      <div class="crumb"><a href="{{base}}">{{group}}</a>{{next}}<span>{{label}}</span></div>
+      <article>{{article}}</article>
+      <nav class="pager" aria-label="Adjacent guides">{{pager}}</nav>
+      <footer><a href="/">AGS Labs</a><a href="/product/runix">Runix</a><a href="/support/">Support</a></footer>
+    </main>
+    <aside><nav aria-label="Page sections">{{toc}}</nav>
+      <button id="copy-page">{{link}} <span>Copy page link</span></button>
+      <a href="{{base}}troubleshooting/">Troubleshooting {{next}}</a>
+      <a href="/product/runix#video">Watch the film {{next}}</a>
+    </aside>
+  </div>
+  <dialog id="search" aria-label="Search documentation">
+    <div class="query">{{search}}<input type="search" aria-label="Search guides" placeholder="Search guides and commands…" autocomplete="off"><button aria-label="Close search">{{close}}</button></div>
+    <div class="matches" aria-live="polite"></div>
+  </dialog>
+  <noscript><style>#guides { display:block; position:static; max-height:none } button {display:none!important} .layout {display:flex;flex-direction:column} main{order:-1}</style></noscript>
+</body>
+</html>

@@ -1,2 +1,7 @@
 node_modules
 dist
+
+# Generated from content/runix when Vite starts
+/product/runix/docs/
+/public/runix-search.json
+/public/runix.env.example

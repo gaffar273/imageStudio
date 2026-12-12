@@ -1,9 +1,10 @@
 import { fileURLToPath } from 'node:url'
 import { defineConfig, type Connect } from 'vite'
+import { buildRunixDocs } from './runix-docs.ts'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
-const pages = ['product/image-studio', 'product/glideYT', 'product/rillboard', 'downloads', 'support']
+const pages = ['product/image-studio', 'product/glideYT', 'product/rillboard', 'product/runix', ...buildRunixDocs(), 'downloads', 'support']
 const servePage: Connect.NextHandleFunction = (req, res, next) => {
   const url = new URL(req.url ?? '/', 'http://localhost')
   const path = url.pathname.replace(/^\/|\/$/g, '')
