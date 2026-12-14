@@ -54,7 +54,6 @@ function Header() {
     onClick={e => { if ((e.target as Element).closest('a')) setOpen(false) }}>
     <div className="rx-wrap">
       <Brand />
-      <a className="rx-labs" href="/">by AGS Labs</a>
       <nav id="rx-links" aria-label="Runix" className={open ? 'is-open' : ''}>
         <a href="#tour">Product tour</a><a href="#features">Features</a>
         <a href="#guide">Installation</a><a href="#faq">FAQ</a>

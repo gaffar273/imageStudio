@@ -31,7 +31,6 @@ a { inline-size: fit-content; }
 .rx-header > div { min-block-size: 4.5rem; gap: 1rem; }
 .rx-brand { font-size: 1.6rem; letter-spacing: -.065em; font-weight: 660; color: white; gap: .35rem; }
 .rx-brand img { inline-size: 2.36rem; margin-inline-start: -.23rem; }
-.rx-labs { padding-inline-start: 1rem; border-inline-start: 1px solid #383638; color: #adabad; font-size: .84rem; }
 .rx-header nav { gap: clamp(1rem, 2.4vw, 2.5rem); margin-inline: auto; }
 .rx-header nav a { gap: .15rem; padding-block: .6rem; }
 .rx-git, .rx-secondary { border: 1px solid #ffffff30; border-radius: .55rem; background: #171718; color: #fff; }
@@ -152,7 +151,6 @@ a { inline-size: fit-content; }
 }
 @media (width <= 43rem) {
   .rx-header > div { min-block-size: 4rem; gap: .68rem; }
-  .rx-labs { display: none; }
   .rx-brand { font-size: 1.4rem; }
   .rx-git { padding: .42rem .65rem; }
   .rx-news { font-size: clamp(.7rem, 3.2vw, .81rem); gap: .38rem; }
