@@ -23,6 +23,7 @@ function Rillboard() {
         actions={<>
           <Button variant="primary" size="lg" href={rillboardDownloads.setup} download><Download size={18} aria-hidden="true" /> Download for Windows</Button>
           <Button size="lg" href={rillboardDownloads.deb} download>Download for Ubuntu / Debian (.deb)</Button>
+          <Button size="lg" href={rillboardDownloads.zip} download>Windows ZIP</Button>
           <Button size="lg" href={rillboardDownloads.standalone} download>Standalone EXE</Button>
           <Button size="lg" href={rillboardDownloads.portable} download>Portable Linux archive</Button>
         </>}
@@ -46,7 +47,7 @@ function Rillboard() {
         <div className="rillboard-guide">
           <article>
             <h3>Smoother handwriting</h3>
-            <p>Pen strokes now follow true curves through every point your pen reports, so fast loops, small letters and tight turns stay round instead of showing corners. Retraced stems, like the tips of n and r, still reach their full length.</p>
+            <p>Pen strokes now follow true curves through every point your pen reports, so fast loops, small letters and tight turns stay round instead of showing corners. Retraced stems, like the tips of n and r, still reach their full length. Available on Windows and Linux.</p>
           </article>
           <article>
             <h3>A proper Windows installer</h3>
@@ -101,7 +102,7 @@ function Rillboard() {
           <div className="rillboard-guide">
             <article>
               <h3>Install on Windows</h3>
-              <p>Run <a href={rillboardDownloads.setup} download><strong>Rillboard-Setup.exe</strong></a> and follow the wizard. It adds Rillboard to the Start menu and, if you choose, the desktop. To use Rillboard without installing, download the <a href={rillboardDownloads.standalone} download>standalone EXE</a> and open it directly.</p>
+              <p>Run <a href={rillboardDownloads.setup} download><strong>Rillboard-Setup.exe</strong></a> and follow the wizard. It adds Rillboard to the Start menu and, if you choose, the desktop. To use Rillboard without installing, download the <a href={rillboardDownloads.standalone} download>standalone EXE</a> and open it directly. The <a href={rillboardDownloads.zip} download>ZIP package</a> holds the app with the Live teaching files: extract it and run <strong>Install Drawing.cmd</strong>.</p>
               <p>Windows may show <strong>Windows protected your PC</strong> for a new download. Choose <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
               <p>Requires 64-bit Windows 10 or 11, .NET Framework 4.8, and the Microsoft Edge WebView2 Runtime.</p>
             </article>

@@ -13,6 +13,7 @@ function Installers({ slug, repository }: { slug: string; repository: string }) 
   </>
   if (slug === 'rillboard') return <>
     <Button variant="dark" href={rillboardDownloads.setup} download>Windows installer</Button>
+    <Button href={rillboardDownloads.zip} download>Windows ZIP</Button>
     <Button href={rillboardDownloads.standalone} download>Standalone EXE</Button>
     <Button href={rillboardDownloads.deb} download>Ubuntu / Debian installer</Button>
     <Button href={rillboardDownloads.portable} download>Other Linux desktops</Button>
