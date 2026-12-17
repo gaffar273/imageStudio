@@ -8,11 +8,11 @@ export const glideDownloads = {
 }
 
 export const rillboardRepository = 'https://github.com/gaffar273/Rillboard'
-export const rillboardVersion = '2.2.0'
+export const rillboardVersion = '2.3.0'
 const rillboardDownloadDirectory = '/downloads/rillboard/' + rillboardVersion
 export const rillboardDownloads = {
-  deb: rillboardDownloadDirectory + '/rillboard.deb?build=34de914',
-  portable: rillboardDownloadDirectory + '/rillboard-linux.tar.gz?build=34de914',
-  installer: rillboardDownloadDirectory + '/Rillboard-Windows.zip?build=34de914',
-  standalone: rillboardDownloadDirectory + '/Rillboard.exe?build=34de914',
+  deb: rillboardDownloadDirectory + '/rillboard.deb?build=cc0e66f',
+  portable: rillboardDownloadDirectory + '/rillboard-linux.tar.gz?build=cc0e66f',
+  installer: rillboardDownloadDirectory + '/Rillboard-Windows.zip?build=cc0e66f',
+  standalone: rillboardDownloadDirectory + '/Rillboard.exe?build=cc0e66f',
 }
