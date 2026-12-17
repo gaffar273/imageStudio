@@ -21,7 +21,7 @@ function Rillboard() {
         accent="Work them out."
         lead="Draw on editable boards, plot equations as you type, and explore calculus offline on Windows and Linux."
         actions={<>
-          <Button variant="primary" size="lg" href={rillboardDownloads.installer} download><Download size={18} aria-hidden="true" /> Download for Windows</Button>
+          <Button variant="primary" size="lg" href={rillboardDownloads.setup} download><Download size={18} aria-hidden="true" /> Download for Windows</Button>
           <Button size="lg" href={rillboardDownloads.deb} download>Download for Ubuntu / Debian (.deb)</Button>
           <Button size="lg" href={rillboardDownloads.standalone} download>Standalone EXE</Button>
           <Button size="lg" href={rillboardDownloads.portable} download>Portable Linux archive</Button>
@@ -45,16 +45,16 @@ function Rillboard() {
         </div>
         <div className="rillboard-guide">
           <article>
-            <h3>Write over Windows apps</h3>
-            <p>Choose <strong>Desktop</strong> to draw over a slide, browser or video. Move the floating toolbar by its grip, or collapse it with the arrow. Rillboard saves your ink locally so you can return to the same page later.</p>
+            <h3>Smoother handwriting</h3>
+            <p>Pen strokes now follow true curves through every point your pen reports, so fast loops, small letters and tight turns stay round instead of showing corners. Retraced stems, like the tips of n and r, still reach their full length.</p>
           </article>
           <article>
-            <h3>Freeze a frame and capture it</h3>
-            <p>In Desktop, choose <strong>Capture to</strong>, then <strong>Area</strong>. The screen freezes while you drag. Add the selection to the current board, a new board page or a new Desktop ink page. You can also save it to the library or a PNG file. Choose <strong>Screen</strong> for a full display.</p>
+            <h3>A proper Windows installer</h3>
+            <p>Download <strong>Rillboard-Setup.exe</strong> and follow the setup wizard. It installs without administrator rights, adds Start menu and desktop shortcuts, updates an earlier install in place, and can be removed from <strong>Settings › Apps</strong>. Your boards are kept.</p>
           </article>
           <article>
-            <h3>Keep media close at hand</h3>
-            <p>Drop files onto <strong>Library</strong> in the Windows toolbar. Drag a picture to <strong>Board</strong> or onto the desktop with Pen active to start a new ink page. Switch to Cursor to drag files into other apps.</p>
+            <h3>Also in 2.3</h3>
+            <p>Choose <strong>Desktop</strong> to write over a slide, browser or video. Freeze the screen and capture an area to a board, keep pictures in the <strong>Library</strong>, and drag them onto a board or the desktop.</p>
           </article>
         </div>
         <p className="rillboard-links">Desktop tools require Windows. On both platforms you can plot equations, calculate symbolically and import PDF and Word files.</p>
@@ -101,7 +101,8 @@ function Rillboard() {
           <div className="rillboard-guide">
             <article>
               <h3>Install on Windows</h3>
-              <p>Extract <strong>Rillboard-Windows.zip</strong> and run <strong>Install Drawing.cmd</strong> to create Desktop and Start menu shortcuts. You can also run <strong>Rillboard.exe</strong> directly.</p>
+              <p>Run <a href={rillboardDownloads.setup} download><strong>Rillboard-Setup.exe</strong></a> and follow the wizard. It adds Rillboard to the Start menu and, if you choose, the desktop. To use Rillboard without installing, download the <a href={rillboardDownloads.standalone} download>standalone EXE</a> and open it directly.</p>
+              <p>Windows may show <strong>Windows protected your PC</strong> for a new download. Choose <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
               <p>Requires 64-bit Windows 10 or 11, .NET Framework 4.8, and the Microsoft Edge WebView2 Runtime.</p>
             </article>
             <article>

@@ -12,7 +12,7 @@ function Installers({ slug, repository }: { slug: string; repository: string }) 
     <Button href={glideDownloads.android}>Android APK</Button>
   </>
   if (slug === 'rillboard') return <>
-    <Button variant="dark" href={rillboardDownloads.installer} download>Windows installer ZIP</Button>
+    <Button variant="dark" href={rillboardDownloads.setup} download>Windows installer</Button>
     <Button href={rillboardDownloads.standalone} download>Standalone EXE</Button>
     <Button href={rillboardDownloads.deb} download>Ubuntu / Debian installer</Button>
     <Button href={rillboardDownloads.portable} download>Other Linux desktops</Button>

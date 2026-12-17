@@ -8,11 +8,13 @@ export const glideDownloads = {
 }
 
 export const rillboardRepository = 'https://github.com/gaffar273/Rillboard'
-export const rillboardVersion = '2.3.0'
+export const rillboardVersion = '2.3.1'
 const rillboardDownloadDirectory = '/downloads/rillboard/' + rillboardVersion
+// Linux packages are built on Linux; until they are rebuilt they stay on 2.3.0.
+const rillboardLinuxDirectory = '/downloads/rillboard/2.3.0'
 export const rillboardDownloads = {
-  deb: rillboardDownloadDirectory + '/rillboard.deb?build=cc0e66f',
-  portable: rillboardDownloadDirectory + '/rillboard-linux.tar.gz?build=cc0e66f',
-  installer: rillboardDownloadDirectory + '/Rillboard-Windows.zip?build=cc0e66f',
-  standalone: rillboardDownloadDirectory + '/Rillboard.exe?build=cc0e66f',
+  deb: rillboardLinuxDirectory + '/rillboard.deb?build=cc0e66f',
+  portable: rillboardLinuxDirectory + '/rillboard-linux.tar.gz?build=cc0e66f',
+  setup: rillboardDownloadDirectory + '/Rillboard-Setup.exe?build=e3bdc3b',
+  standalone: rillboardDownloadDirectory + '/Rillboard.exe?build=e3bdc3b',
 }
