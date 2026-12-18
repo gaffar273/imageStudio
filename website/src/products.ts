@@ -9,8 +9,10 @@ export const glideDownloads = {
 
 export const rillboardRepository = 'https://github.com/gaffar273/Rillboard'
 export const rillboardVersion = '2.3.1'
+export const rillboardAndroidVersion = '1.0.0'
 const rillboardDownloadDirectory = '/downloads/rillboard/' + rillboardVersion
 export const rillboardDownloads = {
+  android: '/downloads/rillboard/android/' + rillboardAndroidVersion + '/Rillboard.apk',
   setup: rillboardDownloadDirectory + '/Rillboard-Setup.exe?build=e3bdc3b',
   zip: rillboardDownloadDirectory + '/Rillboard-Windows.zip?build=e3bdc3b',
   standalone: rillboardDownloadDirectory + '/Rillboard.exe?build=e3bdc3b',

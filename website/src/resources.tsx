@@ -1,7 +1,7 @@
 import { createRoot } from 'react-dom/client'
 import { Button } from './components/ui'
 import { LabsFooter } from './Labs'
-import { products, glideDownloads, rillboardDownloads, rillboardVersion } from './products'
+import { products, glideDownloads, rillboardAndroidVersion, rillboardDownloads, rillboardVersion } from './products'
 import { useRelease } from './hooks/useRelease'
 import './resources.css'
 
@@ -13,6 +13,7 @@ function Installers({ slug, repository }: { slug: string; repository: string }) 
   </>
   if (slug === 'rillboard') return <>
     <Button variant="dark" href={rillboardDownloads.setup} download>Windows installer</Button>
+    <Button href={rillboardDownloads.android} download>Android APK</Button>
     <Button href={rillboardDownloads.zip} download>Windows ZIP</Button>
     <Button href={rillboardDownloads.standalone} download>Standalone EXE</Button>
     <Button href={rillboardDownloads.deb} download>Ubuntu / Debian installer</Button>
@@ -32,7 +33,12 @@ function ResourcePage({ support }: { support: boolean }) {
       </header>
       <div className="resource-list">{products.map(product =>
         <article key={product.slug}>
-          <div><h2>{product.name}</h2><p>{product.platform}{!support && product.slug === 'rillboard' && ` · ${rillboardVersion}`}</p></div>
+          <div>
+            <h2>{product.name}</h2>
+            <p>{!support && product.slug === 'rillboard'
+              ? `Windows and Linux ${rillboardVersion} · Android ${rillboardAndroidVersion}`
+              : product.platform}</p>
+          </div>
           <div className="resource-actions">{support ?
             <><Button variant="dark" href={product.slug === 'runix' ? '/product/runix/docs/' : '/product/' + product.slug + '#guide'}>Setup guide</Button>
               <Button href={product.repository + '/issues'}>Report an issue</Button></> :

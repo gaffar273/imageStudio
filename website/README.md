@@ -22,6 +22,8 @@ Add product names, artwork, descriptions and walkthrough links in `public/produc
 
 Rillboard serves its Windows setup wizard (`Rillboard-Setup.exe`) and standalone EXE, Debian installer, and portable Linux archive from `public/downloads/rillboard/<version>/`. When replacing the installers, update `rillboardVersion` in `src/products.ts` so the product and downloads pages use the same build.
 
+The signed Android APK lives at `public/downloads/rillboard/android/<version>/Rillboard.apk`. Update `rillboardAndroidVersion` in `src/products.ts` when publishing a new APK.
+
 ## Runix documentation
 
 The guides at `/product/runix/docs/` are static HTML pages. Vite renders the local Markdown snapshot in `content/runix` using `runix-docs.ts` and `scripts/runix-docs.html`. The pages and search index are generated locally and ignored by Git.

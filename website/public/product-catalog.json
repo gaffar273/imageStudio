@@ -38,9 +38,9 @@
   {
     "slug": "rillboard",
     "name": "Rillboard",
-    "platform": "Windows + Linux",
+    "platform": "Windows + Linux + Android",
     "category": "Drawing and teaching",
-    "description": "Draw on editable boards, plot equations as you type, and explore calculus with an offline symbolic calculator.",
+    "description": "Draw on editable boards and annotate PDFs on Windows, Linux, and Android. Explore graphs and calculus on desktop.",
     "repository": "https://github.com/gaffar273/Rillboard",
     "image": "/media/rillboard-workspace.png",
     "alt": "Rillboard’s Windows workspace showing the drawing toolbar and the Start drawing and My boards buttons",
@@ -52,7 +52,7 @@
       "Live graphs and symbolic calculus",
       "Optional live teaching"
     ],
-    "summary": "Draw, graph, and calculate offline on Windows or Linux."
+    "summary": "Draw and annotate PDFs offline on Windows, Linux, and Android."
   },
   {
     "slug": "runix",

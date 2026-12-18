@@ -13,6 +13,13 @@
   ],
   "headers": [
     {
+      "source": "/downloads/rillboard/android/:version/Rillboard.apk",
+      "headers": [
+        { "key": "Content-Type", "value": "application/vnd.android.package-archive" },
+        { "key": "Content-Disposition", "value": "attachment; filename=Rillboard.apk" }
+      ]
+    },
+    {
       "source": "/downloads/rillboard/:version/rillboard-linux.tar.gz",
       "headers": [
         { "key": "Content-Type", "value": "application/gzip" },

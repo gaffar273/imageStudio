@@ -2,7 +2,7 @@ import { createRoot } from 'react-dom/client'
 import { Download, FolderOpen, GraduationCap, Pencil } from 'lucide-react'
 import { LandingHero, LabsFooter } from './Labs'
 import { Button, Em } from './components/ui'
-import { rillboardDownloads, rillboardRepository, rillboardVersion } from './products'
+import { rillboardAndroidVersion, rillboardDownloads, rillboardRepository, rillboardVersion } from './products'
 import './rillboard.css'
 
 const features = [
@@ -19,15 +19,16 @@ function Rillboard() {
         label={<><img className="rillboard-mark" src="/rillboard-icon.svg" alt="" width="44" height="44" /> Rillboard</>}
         title="Sketch ideas."
         accent="Work them out."
-        lead="Draw on editable boards, plot equations as you type, and explore calculus offline on Windows and Linux."
+        lead="Draw and annotate PDFs offline on Windows, Linux, and Android. Explore graphs and calculus in the desktop app."
         actions={<>
           <Button variant="primary" size="lg" href={rillboardDownloads.setup} download><Download size={18} aria-hidden="true" /> Download for Windows</Button>
+          <Button size="lg" href={rillboardDownloads.android} download>Download for Android (.apk)</Button>
           <Button size="lg" href={rillboardDownloads.deb} download>Download for Ubuntu / Debian (.deb)</Button>
           <Button size="lg" href={rillboardDownloads.zip} download>Windows ZIP</Button>
           <Button size="lg" href={rillboardDownloads.standalone} download>Standalone EXE</Button>
           <Button size="lg" href={rillboardDownloads.portable} download>Portable Linux archive</Button>
         </>}
-        note={<>Version {rillboardVersion} · <a href="#release-notes">Release notes</a> · <a href="#guide">Setup guide</a></>}
+        note={<><a href="#release-notes">Desktop {rillboardVersion}</a> · <a href="#android">Android {rillboardAndroidVersion}</a> · <a href="#guide">Setup guide</a></>}
       >
         <figure id="workspace" className="rillboard-preview">
           <img
@@ -38,6 +39,20 @@ function Rillboard() {
           />
         </figure>
       </LandingHero>
+
+      <section id="android" className="landing-section" aria-labelledby="android-title">
+        <div className="section-head">
+          <h2 id="android-title">Rillboard for <Em>Android.</Em></h2>
+          <p>Sketch on a phone with a compact bottom toolbar, or move the toolbar to any edge on a tablet. Import PDFs, write on their pages, and export a copy with your annotations.</p>
+          <p><a className="rillboard-install-link" href="#install-android">Install on Android 8.0 or later</a></p>
+        </div>
+        <div className="rillboard-android-previews">
+          <img src="/media/rillboard-android-phone.png" width="800" height="1680" loading="lazy"
+            alt="Rillboard on an Android phone with a compact drawing toolbar at the bottom" />
+          <img src="/media/rillboard-android-tablet.png" width="1200" height="850" loading="lazy"
+            alt="Rillboard on an Android tablet with a movable toolbar and quick color controls" />
+        </div>
+      </section>
 
       <section id="release-notes" className="landing-section" aria-labelledby="release-title">
         <div className="section-head">
@@ -58,7 +73,7 @@ function Rillboard() {
             <p>Choose <strong>Desktop</strong> to write over a slide, browser or video. Freeze the screen and capture an area to a board, keep pictures in the <strong>Library</strong>, and drag them onto a board or the desktop.</p>
           </article>
         </div>
-        <p className="rillboard-links">Desktop tools require Windows. On both platforms you can plot equations, calculate symbolically and import PDF and Word files.</p>
+        <p className="rillboard-links">Desktop ink tools require Windows. On Windows and Linux you can plot equations, calculate symbolically and import PDF and Word files.</p>
       </section>
 
       <section id="graph-studio" className="landing-section" aria-labelledby="graph-studio-title">
@@ -110,6 +125,12 @@ function Rillboard() {
               <h3>Install on Linux</h3>
               <p>On Ubuntu, Debian or Mint, open the <a href={rillboardDownloads.deb} download>.deb installer</a> with your software installer, choose <strong>Install</strong>, then open Rillboard from Applications.</p>
               <p>Other desktops: extract the <a href={rillboardDownloads.portable} download>portable archive</a> and run <code>sh rillboard/linux/install.sh</code>. Linux requires Python 3 and a desktop browser.</p>
+            </article>
+            <article id="install-android">
+              <h3>Install on Android</h3>
+              <a href={rillboardDownloads.android} download>Download Rillboard.apk</a>
+              <p>Open the APK on your phone or tablet and follow the installation prompts. If Android asks, allow your browser or file manager to install apps from this source.</p>
+              <p>Requires Android 8.0 or later.</p>
             </article>
             <article>
               <h3>Connect live teaching on Windows</h3>
