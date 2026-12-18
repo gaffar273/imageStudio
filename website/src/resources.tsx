@@ -47,7 +47,8 @@ function ResourcePage({ support }: { support: boolean }) {
               <a className="resource-link" href={product.repository}>Source on GitHub</a>
             </> :
             <><Installers slug={product.slug} repository={product.repository} />
-              <a className="resource-link" href={product.slug === 'rillboard' ? '/product/rillboard#release-notes' : product.repository + '/releases'}>Release notes</a></>}
+              <a className="resource-link" href={product.slug === 'rillboard' ? '/product/rillboard#release-notes' : product.repository + '/releases'}>{product.slug === 'rillboard' ? 'Desktop release notes' : 'Release notes'}</a>
+              {product.slug === 'rillboard' && <a className="resource-link" href="/product/rillboard#android">Android release notes</a>}</>}
           </div>
         </article>)}</div>
       <a className="resource-link" href="/troubleshooting/windows/">Troubleshoot a Windows installation</a>

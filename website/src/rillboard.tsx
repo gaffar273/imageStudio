@@ -7,8 +7,8 @@ import './rillboard.css'
 
 const features = [
   { Icon: Pencil, title: 'Draw and diagram', detail: 'Write with a pen or mouse and build diagrams with shapes, arrows, and blank graph paper.' },
-  { Icon: FolderOpen, title: 'Keep editable boards', detail: 'Organize boards into folders on your PC. Export a drawing as PNG, SVG, or PDF when you need to share it.' },
-  { Icon: GraduationCap, title: 'Work through lessons', detail: 'A connected assistant can add explanations, diagrams, and practice questions. Scroll back through earlier steps and add your own notes.' },
+  { Icon: FolderOpen, title: 'Keep editable boards', detail: 'Organize boards into folders on your device. Export a drawing as PNG, SVG, or PDF when you need to share it.' },
+  { Icon: GraduationCap, title: 'Work through lessons', detail: 'Live teaching is available only on Windows. On Android, open a saved lesson to review its steps and captions offline.' },
 ]
 
 function Rillboard() {
@@ -19,7 +19,7 @@ function Rillboard() {
         label={<><img className="rillboard-mark" src="/rillboard-icon.svg" alt="" width="44" height="44" /> Rillboard</>}
         title="Sketch ideas."
         accent="Work them out."
-        lead="Draw and annotate PDFs offline on Windows, Linux, and Android. Explore graphs and calculus in the desktop app."
+        lead="Draw, annotate PDFs and explore graphs and calculus offline on Windows, Linux and Android."
         actions={<>
           <Button variant="primary" size="lg" href={rillboardDownloads.setup} download><Download size={18} aria-hidden="true" /> Download for Windows</Button>
           <Button size="lg" href={rillboardDownloads.android} download>Download for Android (.apk)</Button>
@@ -43,20 +43,21 @@ function Rillboard() {
       <section id="android" className="landing-section" aria-labelledby="android-title">
         <div className="section-head">
           <h2 id="android-title">Rillboard for <Em>Android.</Em></h2>
-          <p>Sketch on a phone with a compact bottom toolbar, or move the toolbar to any edge on a tablet. Import PDFs, write on their pages, and export a copy with your annotations.</p>
-          <p><a className="rillboard-install-link" href="#install-android">Install on Android 8.0 or later</a></p>
+          <p>In Android {rillboardAndroidVersion}, tap <strong>More tools (+)</strong> to plot functions, explore calculus or open the symbolic calculator. Select a drawing to rotate it, reorder layers or change its style.</p>
+          <p>Import PDF pages, Word documents or PowerPoint slides. Present with a laser pointer and restore earlier work from version history.</p>
+          <p><a className="rillboard-install-link" href={rillboardDownloads.android} download>Download Android {rillboardAndroidVersion} (.apk)</a> · <a className="rillboard-install-link" href="#install-android">Installation guide</a></p>
         </div>
         <div className="rillboard-android-previews">
           <img src="/media/rillboard-android-phone.png" width="800" height="1680" loading="lazy"
-            alt="Rillboard on an Android phone with a compact drawing toolbar at the bottom" />
+            alt="Rillboard on an Android phone plotting sin(x) and x on the same axes" />
           <img src="/media/rillboard-android-tablet.png" width="1200" height="850" loading="lazy"
-            alt="Rillboard on an Android tablet with a movable toolbar and quick color controls" />
+            alt="Rillboard’s editable Project canvas template with a docked toolbar on an Android tablet" />
         </div>
       </section>
 
       <section id="release-notes" className="landing-section" aria-labelledby="release-title">
         <div className="section-head">
-          <h2 id="release-title">What’s new in <Em>{rillboardVersion}</Em></h2>
+          <h2 id="release-title">What’s new in desktop <Em>{rillboardVersion}</Em></h2>
           <p><time dateTime="2026-12-17">December 17, 2026</time></p>
         </div>
         <div className="rillboard-guide">
@@ -73,13 +74,13 @@ function Rillboard() {
             <p>Choose <strong>Desktop</strong> to write over a slide, browser or video. Freeze the screen and capture an area to a board, keep pictures in the <strong>Library</strong>, and drag them onto a board or the desktop.</p>
           </article>
         </div>
-        <p className="rillboard-links">Desktop ink tools require Windows. On Windows and Linux you can plot equations, calculate symbolically and import PDF and Word files.</p>
+        <p className="rillboard-links">Desktop ink tools require Windows. Graphing, symbolic calculations and PDF and Word imports are also available on Android.</p>
       </section>
 
       <section id="graph-studio" className="landing-section" aria-labelledby="graph-studio-title">
         <div className="section-head">
           <h2 id="graph-studio-title">Inside <Em>Graph Studio.</Em></h2>
-          <p>Open <strong>ƒ(x)</strong> from the board toolbar. Type <kbd>pi</kbd> for π, <kbd>x^4</kbd> for x⁴, or <kbd>int</kbd> for an integral with editable bounds. Use the keyboard icon beside an expression to enter symbols in Graph or Calculate.</p>
+          <p>On desktop, open <strong>ƒ(x)</strong> from the board toolbar. Type <kbd>pi</kbd> for π, <kbd>x^4</kbd> for x⁴, or <kbd>int</kbd> for an integral with editable bounds. Use the keyboard icon beside an expression to enter symbols in Graph or Calculate.</p>
         </div>
         <div className="rillboard-math-grid">
           <figure className="rillboard-math-card">
@@ -128,12 +129,12 @@ function Rillboard() {
             </article>
             <article id="install-android">
               <h3>Install on Android</h3>
-              <a href={rillboardDownloads.android} download>Download Rillboard.apk</a>
+              <a href={rillboardDownloads.android} download>Download Rillboard {rillboardAndroidVersion} (.apk)</a>
               <p>Open the APK on your phone or tablet and follow the installation prompts. If Android asks, allow your browser or file manager to install apps from this source.</p>
-              <p>Requires Android 8.0 or later.</p>
+              <p>Requires Android 8.0 or later. To keep your boards, install the update over the current app.</p>
             </article>
             <article>
-              <h3>Connect live teaching on Windows</h3>
+              <h3>Connect live teaching on Windows only</h3>
               <p>With Node.js 18 or later installed, open <strong>Settings</strong> in Rillboard. Under <strong>Add-ons</strong>, choose <strong>Add teaching</strong>, then <strong>Set up</strong> to connect your assistant.</p>
               <a href={rillboardRepository + '/blob/main/TEACHER.md'}>Read the teaching guide</a>
             </article>
