@@ -39,6 +39,7 @@ const questions = [
   ['Can I use my own domain?', 'Yes. Use a domain on a public server with automatic HTTPS, or connect a Cloudflare Tunnel when hosting behind a router.', 'domains'],
   ['How do I deploy a monorepo?', 'Create a project for each app. Set its root directory and watch paths so changes to a shared package can trigger the right builds.', 'deploy/monorepo'],
   ['What happens to my data when I update Runix?', 'The Compose launcher reuses your existing volumes. Back up the Runix database and your application data separately before making changes.', 'compose'],
+  ['Can I use Runix for my business?', 'Runix is source-available for education. You can read the code, study it and run unmodified copies to learn. Modifying, selling or using it commercially needs written permission from the author.', repo + '/blob/main/LICENSE'],
 ]
 
 function Brand() {
@@ -204,13 +205,15 @@ function Runix() {
         <div><span className="rx-label">FAQ</span><h2>Common questions</h2>
           <a href={repo + '/issues'}>Ask on GitHub <ArrowUpRight /></a></div>
         <div>{questions.map(([title, text, path]) => <details key={title}>
-          <summary>{title}<ChevronDown /></summary><p>{text} <a href={docs + path + '/'}>Read the guide <ArrowRight /></a></p>
+          <summary>{title}<ChevronDown /></summary><p>{text} {path.startsWith('https:')
+            ? <a href={path}>Read the license <ArrowUpRight /></a>
+            : <a href={docs + path + '/'}>Read the guide <ArrowRight /></a>}</p>
         </details>)}</div>
       </section>
     </main>
     <footer className="rx-wrap rx-footer">
       <Brand /><a href={docs}>Documentation</a><a href="/">AGS Labs</a><a href="/#products">All products</a>
-      <a href={repo}>GitHub</a><a href="/support/">Support</a><a href="#guide">Install Runix <ArrowRight /></a>
+      <a href={repo}>GitHub</a><a href={repo + '/blob/main/LICENSE'}>License</a><a href="/support/">Support</a><a href="#guide">Install Runix <ArrowRight /></a>
     </footer>
   </>
 }
