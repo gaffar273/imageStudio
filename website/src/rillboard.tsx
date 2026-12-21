@@ -28,7 +28,7 @@ function Rillboard() {
           <Button size="lg" href={rillboardDownloads.standalone} download>Standalone EXE</Button>
           <Button size="lg" href={rillboardDownloads.portable} download>Portable Linux archive</Button>
         </>}
-        note={<><a href="#release-notes">Desktop {rillboardVersion}</a> · <a href="#android">Android {rillboardAndroidVersion}</a> · <a href="#guide">Setup guide</a> · <a href="#license">License</a></>}
+        note={<><a href="#release-notes">Desktop {rillboardVersion}</a> · <a href="#android">Android {rillboardAndroidVersion}</a> · <a href="#guide">Setup guide</a></>}
       >
         <figure id="workspace" className="rillboard-preview">
           <img
@@ -139,20 +139,7 @@ function Rillboard() {
               <a href={rillboardRepository + '/blob/main/TEACHER.md'}>Read the teaching guide</a>
             </article>
           </div>
-          <section id="license" className="rillboard-guide" aria-label="Rillboard licensing">
-            <article>
-              <h3>Educational use license</h3>
-              <p>You can study the current source and use unmodified Rillboard for free in noncommercial education. You need written permission to modify, redistribute, sell or use it commercially, including for paid courses.</p>
-              <a href={rillboardRepository + '/blob/main/LICENSE'}>Read the full license</a>
-            </article>
-            <article>
-              <h3>Earlier releases</h3>
-              <p>Desktop 2.3.1 and Android 1.2.0 retain their original MIT license.</p>
-              <a href={rillboardRepository + '/blob/v2.3.1/LICENSE'}>Desktop 2.3.1 license</a> · <a href={rillboardRepository + '/blob/android-1.2.0/LICENSE'}>Android 1.2.0 license</a>
-            </article>
-          </section>
           <div className="rillboard-links">
-            <a href={rillboardRepository + '/issues/new'}>Request permission</a>
             <a href={rillboardRepository}>Source on GitHub</a>
             <a href={rillboardRepository + '/releases'}>GitHub releases</a>
             <a href={rillboardRepository + '/issues'}>Report an issue</a>
