@@ -11,8 +11,9 @@ function copy(from, to) {
   mkdirSync(dirname(target), { recursive: true })
   copyFileSync(join(root, from), target)
 }
+// Planning notes in docs/roadmap are for the repository, not the site.
 for (const path of readdirSync(join(root, 'docs'), { recursive: true })) {
-  if (path.endsWith('.md')) copy(join('docs', path), path)
+  if (path.endsWith('.md') && !path.startsWith('roadmap')) copy(join('docs', path), path)
 }
 copy('infra/cicd.md', 'cicd.md')
-copy('runix.env.example', 'runix.env.example')
+copy('infra/docker/runix.env.example', 'runix.env.example')

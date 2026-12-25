@@ -28,7 +28,7 @@ const groups: [string, LucideIcon, [string, string][]][] = [
   ]],
   ['Manage Runix', Server, [
     ['databases', 'Databases and backups'], ['accounts', 'Accounts and teams'], ['start/ssh', 'SSH servers'],
-    ['troubleshooting', 'Troubleshooting'],
+    ['logs', 'Logs and hardware usage'], ['troubleshooting', 'Troubleshooting'],
   ]],
   ['Reference', BookOpen, [
     ['architecture', 'Architecture'], ['host-install', 'Native host install'], ['development', 'Local development'], ['cicd', 'Runix CI/CD'],
