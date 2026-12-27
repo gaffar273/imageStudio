@@ -58,20 +58,24 @@ function Rillboard() {
       <section id="release-notes" className="landing-section" aria-labelledby="release-title">
         <div className="section-head">
           <h2 id="release-title">What’s new in desktop <Em>{rillboardVersion}</Em></h2>
-          <p><time dateTime="2026-12-17">December 17, 2026</time></p>
+          <p><time dateTime="2026-12-27">December 27, 2026</time></p>
         </div>
         <div className="rillboard-guide">
           <article>
-            <h3>Smoother handwriting</h3>
-            <p>Pen strokes now follow true curves through every point your pen reports, so fast loops, small letters and tight turns stay round instead of showing corners. Retraced stems, like the tips of n and r, still reach their full length. Available on Windows and Linux.</p>
+            <h3>Midnight grid</h3>
+            <p>Open the menu and choose <strong>Midnight grid</strong> under <strong>Canvas background</strong> for a near-black board with faint grid lines that fade toward the edges. The grid follows your drawing as you pan and zoom, and exports leave the lines out.</p>
           </article>
           <article>
-            <h3>A proper Windows installer</h3>
-            <p>Download <strong>Rillboard-Setup.exe</strong> and follow the setup wizard. It installs without administrator rights, adds Start menu and desktop shortcuts, updates an earlier install in place, and can be removed from <strong>Settings › Apps</strong>. Your boards are kept.</p>
+            <h3>Room for bigger work</h3>
+            <p>Import a whole PDF or choose any page range; the 20-page limit is gone. Boards are no longer capped at 2,000 objects, and Graph Studio plots more than eight expressions at once. Very large documents need more time and storage.</p>
           </article>
           <article>
-            <h3>Also in 2.3</h3>
-            <p>Choose <strong>Desktop</strong> to write over a slide, browser or video. Freeze the screen and capture an area to a board, keep pictures in the <strong>Library</strong>, and drag them onto a board or the desktop.</p>
+            <h3>Ubuntu and Debian installer fixed</h3>
+            <p>The 2.3.1 <strong>.deb</strong> package stopped with an error instead of installing. If you ran into that, download the 2.4.0 package and open it again.</p>
+          </article>
+          <article>
+            <h3>Earlier in 2.3</h3>
+            <p>Smoother pen strokes that stay round in fast loops and small letters, a <strong>Windows setup wizard</strong>, and <strong>Desktop</strong> mode for writing over a slide, browser or video on Windows.</p>
           </article>
         </div>
         <p className="rillboard-links">Desktop ink tools require Windows. Graphing, symbolic calculations and PDF and Word imports are also available on Android.</p>
