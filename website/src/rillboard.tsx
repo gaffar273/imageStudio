@@ -58,24 +58,24 @@ function Rillboard() {
       <section id="release-notes" className="landing-section" aria-labelledby="release-title">
         <div className="section-head">
           <h2 id="release-title">What’s new in desktop <Em>{rillboardVersion}</Em></h2>
-          <p><time dateTime="2026-12-27">December 27, 2026</time></p>
+          <p><time dateTime="2026-12-28">December 28, 2026</time></p>
         </div>
         <div className="rillboard-guide">
           <article>
-            <h3>Midnight grid</h3>
-            <p>Open the menu and choose <strong>Midnight grid</strong> under <strong>Canvas background</strong> for a near-black board with faint grid lines that fade toward the edges. The grid follows your drawing as you pan and zoom, and exports leave the lines out.</p>
+            <h3>Safer saving</h3>
+            <p>Opening a file or resetting the canvas now keeps your current drawing in <strong>Version history</strong> first. On Linux, autosave no longer stops when browser storage fills up, and boards made in a second window stay in your list. If a save ever fails, the warning shows at every window size.</p>
           </article>
           <article>
-            <h3>Room for bigger work</h3>
-            <p>Import a whole PDF or choose any page range; the 20-page limit is gone. Boards are no longer capped at 2,000 objects, and Graph Studio plots more than eight expressions at once. Very large documents need more time and storage.</p>
+            <h3>Erasing and selecting</h3>
+            <p>Quick swipes with the object eraser catch every line they cross. Erasing ink leaves the graph paper or frame around it in place; tap those to erase them. You can also pick an object that has a frame drawn around it.</p>
           </article>
           <article>
-            <h3>Ubuntu and Debian installer fixed</h3>
-            <p>The 2.3.1 <strong>.deb</strong> package stopped with an error instead of installing. If you ran into that, download the 2.4.0 package and open it again.</p>
+            <h3>Easier editing</h3>
+            <p><kbd>Esc</kbd> keeps the text you typed, rotated shapes resize along their own sides, and pasted objects land where you are looking. Undo treats a run of arrow-key moves as one step and is much faster on large boards. Tall boards export as sharper PNGs.</p>
           </article>
           <article>
-            <h3>Earlier in 2.3</h3>
-            <p>Smoother pen strokes that stay round in fast loops and small letters, a <strong>Windows setup wizard</strong>, and <strong>Desktop</strong> mode for writing over a slide, browser or video on Windows.</p>
+            <h3>Earlier in 2.4</h3>
+            <p>The <strong>Midnight grid</strong> background, imports of whole PDFs or any page range, boards with more than 2,000 objects, and a repaired <strong>.deb</strong> installer for Ubuntu and Debian.</p>
           </article>
         </div>
         <p className="rillboard-links">Desktop ink tools require Windows. Graphing, symbolic calculations and PDF and Word imports are also available on Android.</p>
