@@ -8,7 +8,7 @@ export const glideDownloads = {
 }
 
 export const rillboardRepository = 'https://github.com/gaffar273/Rillboard'
-export const rillboardVersion = '2.4.1'
+export const rillboardVersion = '2.4.2'
 export const rillboardAndroidVersion = '1.2.0'
 const rillboardDownloadDirectory = '/downloads/rillboard/' + rillboardVersion
 export const rillboardDownloads = {

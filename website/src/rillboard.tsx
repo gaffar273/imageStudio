@@ -62,16 +62,16 @@ function Rillboard() {
         </div>
         <div className="rillboard-guide">
           <article>
-            <h3>Safer saving</h3>
-            <p>Opening a file or resetting the canvas now keeps your current drawing in <strong>Version history</strong> first. On Linux, autosave no longer stops when browser storage fills up, and boards made in a second window stay in your list. If a save ever fails, the warning shows at every window size.</p>
+            <h3>Smooth wheel scrolling</h3>
+            <p>Scrolling the board with a mouse wheel now glides instead of jumping. It follows the refresh rate of your screen, so a 120, 144 or 165 Hz display shows the difference, and there is nothing to set up.</p>
           </article>
           <article>
-            <h3>Erasing and selecting</h3>
-            <p>Quick swipes with the object eraser catch every line they cross. Erasing ink leaves the graph paper or frame around it in place; tap those to erase them. You can also pick an object that has a frame drawn around it.</p>
+            <h3>Precise when you need it</h3>
+            <p>Touchpad scrolling still responds immediately, and pressing the pen or mouse on the board stops the glide so your stroke lands where you draw it. If you turn off animation effects in Windows, the wheel moves the board in single steps.</p>
           </article>
           <article>
-            <h3>Easier editing</h3>
-            <p><kbd>Esc</kbd> keeps the text you typed, rotated shapes resize along their own sides, and pasted objects land where you are looking. Undo treats a run of arrow-key moves as one step and is much faster on large boards. Tall boards export as sharper PNGs.</p>
+            <h3>Safer saving and easier editing</h3>
+            <p>Added in 2.4.1: opening a file or resetting the canvas first keeps your drawing in <strong>Version history</strong>, the object eraser catches every line it crosses, <kbd>Esc</kbd> keeps the text you typed, and undo is much faster on large boards.</p>
           </article>
           <article>
             <h3>Earlier in 2.4</h3>
