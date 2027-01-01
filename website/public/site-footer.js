@@ -5,7 +5,7 @@ const views = {
     name:'AGS Labs', description:'Independent software for the devices you use every day.',
     heading:'', accent:'', actions:[],
     index:[['Inside the lab','/#studio'],['Products','/#products'],['Downloads','/downloads/'],['Support','/support/']],
-    resources:[['Windows installation help','/troubleshooting/windows/'],['Image Studio privacy','/privacy/']],
+    resources:[['Windows installation help','/troubleshooting/windows/'],['Image Studio privacy','/privacy/'],['Rillboard privacy','/rillboard/privacy']],
   },
   image: {
     name:'Image Studio', description:'A desktop app for making and editing pictures with models that run on your own graphics card.',

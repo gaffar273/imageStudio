@@ -13,6 +13,7 @@ The AGS Labs product catalog lives at https://agslabs.tech. Each product has its
 | Runix | `/product/runix` (also `/runix`) |
 | Runix docs | `/product/runix/docs/` |
 | Image Studio privacy | `/privacy/` |
+| Rillboard privacy | `/rillboard/privacy` |
 
 Run `npm ci` then `npm run dev` from this directory. `npm run build` type-checks the project and builds the static pages into `dist/`. Use `npm run preview` for the production build.
 

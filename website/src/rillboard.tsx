@@ -147,6 +147,7 @@ function Rillboard() {
             <a href={rillboardRepository}>Source on GitHub</a>
             <a href={rillboardRepository + '/releases'}>GitHub releases</a>
             <a href={rillboardRepository + '/issues'}>Report an issue</a>
+            <a href="/rillboard/privacy">Privacy</a>
           </div>
         </div>
       </section>
